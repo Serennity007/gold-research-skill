@@ -1,11 +1,11 @@
 # Research desk input contract / 研究工作台输入约定
 
-Python 3.10+; standard library only. The eight research profiles share the versioned `desk_core` component. Legacy sector/specialist commands remain available and retain their documented assumptions.
+Python 3.10+; standard library only. The eight research profiles belong to the upstream [`taotao-futures-research` workbench](https://github.com/Serennity007/taotao-futures-research) and share the versioned `desk_core` component; this Skill ships and accepts only the `gold` profile. Legacy sector/specialist commands remain available and retain their documented assumptions.
 
 ## Start with a reproducible example
 
 ```bash
-python scripts/run_desk.py run --config examples/desk-demo/ferrous/config.json --out output --lang en
+python scripts/run_desk.py run --config examples/desk-demo/gold/config.json --out output --lang en
 python scripts/run_desk.py verify output/desk-EXACT-RUN-DIRECTORY
 python scripts/run_desk.py replay output/desk-EXACT-RUN-DIRECTORY --out output --lang zh-CN
 ```
@@ -21,7 +21,7 @@ See the fully populated `examples/desk-demo/<profile>/config.json` rather than g
 | Field | Meaning |
 |---|---|
 | `schema_version` | Integer `1` |
-| `profile` | `gold`, `crude-oil`, `ec-shipping`, `equity-index`, `ferrous`, `nonferrous`, `chemicals`, `agriculture` |
+| `profile` | One of the eight upstream `taotao-futures-research` profiles (`gold`, `crude-oil`, `ec-shipping`, `equity-index`, `ferrous`, `nonferrous`, `chemicals`, `agriculture`); this Skill ships and accepts only `gold` |
 | `data_kind` | `synthetic` or `imported_observations`; never silently substituted |
 | `as_of` | ISO-8601 timestamp with UTC offset |
 | `instrument` | Explicit `product`, dated `contract`, ISO currency and `unit` |
