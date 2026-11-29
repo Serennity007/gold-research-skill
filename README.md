@@ -36,7 +36,7 @@ The supplied CSV files are synthetic; dates label the exercise. They test calcul
 
 ## Check the numbers
 
-The price fixture moves from a previous close of 98 to 102, back above a manually declared support of 100; MA5, MA10 and MA20 still slope down. Both observations remain in the report.
+The price fixture moves from a previous close of 98 to 102, back above a manually declared support of 100; MA5, MA10 and MA20 remain in descending alignment (MA5 < MA10 < MA20). Both observations remain in the report.
 
 A separate macro fixture moves gold from 2,000 to 2,040 and silver from 25 to 24, so the gold/silver ratio rises from 80 to 85. The dollar rises 1%; real yields move from 2.0% to 2.1%, a 10-basis-point change. These are independent synthetic inputs and are not combined with the price fixture.
 
